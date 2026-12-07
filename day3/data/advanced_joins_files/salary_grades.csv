@@ -1,0 +1,4 @@
+grade,min_salary,max_salary
+C,20000,50000
+B,50001,100000
+A,100001,150000

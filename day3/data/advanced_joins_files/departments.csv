@@ -1,0 +1,6 @@
+department_id,department_name,is_available
+10,Engineering,True
+20,Sales,False
+30,Finance,True
+40,Support,False
+50,Operations,True

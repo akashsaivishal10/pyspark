@@ -1,0 +1,7 @@
+customer_id,customer_name,region,status
+1,Akash,Hyderabad,Active
+1,Akash,Chennai,Active
+2,Rahul,Bangalore,Active
+3,Ravi,Hyderabad,Inactive
+4,Suresh,Delhi,Active
+6,Meena,Mumbai,Active

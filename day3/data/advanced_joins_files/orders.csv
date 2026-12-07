@@ -1,0 +1,7 @@
+order_id,customer_id,region,amount,order_date
+101,1,Hyderabad,5000,2024-06-15
+102,2,Bangalore,3000,2025-03-20
+103,1,Chennai,4000,2025-02-10
+104,3,Hyderabad,2500,2024-11-05
+105,5,Pune,7000,2025-07-18
+106,4,Delhi,1500,2025-01-12

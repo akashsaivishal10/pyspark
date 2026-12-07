@@ -1,0 +1,7 @@
+employee_id,employee_name,salary,department_id,status,hire_date
+101,Akash,45000,10,Active,2024-01-10
+102,Rahul,75000,20,Active,2023-05-12
+103,Ravi,120000,10,Inactive,2022-08-01
+104,Suresh,30000,30,Active,2025-02-15
+105,Meena,160000,20,Active,2021-11-20
+106,Kiran,50000,40,Active,2024-09-03
