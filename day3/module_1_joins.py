@@ -293,5 +293,24 @@ result4 = (
 )
 result4.show()
 
+# Find unmatched salary records	Employees + Salary Grades
+# Employees + Salary Grades
+result5 = (
+    employees_df.alias("emp")
+    .join(
+        salary_grades_df.alias("salary"),
+        (col("emp.salary") >= col("salary.min_salary"))
+        & (col("emp.salary") <= col("salary.max_salary")),
+        "left",
+    )
+    .select(
+        col("emp.employee_name"),
+        col("emp.salary"),
+        col("salary.grade"),
+    )
+)
+
+result5.show()
+
 
 result.explain("formatted")
