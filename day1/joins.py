@@ -88,7 +88,8 @@ left_semi.show()
 # Left Semi Join is useful because you need only customer records, not order details.
 # Remember: Left Semi = Matching rows from Left only.
 
-# 2. Left Anti Join A Left Anti Join returns only non-matching records from the LEFT DataFrame.
+# 2.LEFT ANTI JOIN returns only those records from the LEFT DataFrame 
+# that do NOT have a matching record in the RIGHT DataFrame.
 
 left_anti = customer_df.join(
     orders_df,
